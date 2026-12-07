@@ -1,0 +1,15 @@
+{
+  "name": "student-task-reminder-manager",
+  "version": "1.0.0",
+  "description": "Electron desktop task and reminder manager for students - Section A2",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^34.5.8"
+  },
+  "allowScripts": {
+    "electron@34.5.8": true
+  }
+}
