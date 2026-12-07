@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self';">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task & Reminder Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div><p class="eyebrow">STUDENT WORKSPACE</p><h1>Task & Reminder Manager</h1><p class="subtitle">Plan your coursework. Stay on track.</p></div>
+      <button class="primary-btn" id="addTaskBtn">＋ Add Task</button>
+    </header>
+
+    <section class="stats-grid">
+      <article class="stat-card"><span>Total tasks</span><strong id="totalCount">0</strong></article>
+      <article class="stat-card"><span>Pending</span><strong id="pendingCount">0</strong></article>
+      <article class="stat-card"><span>Completed</span><strong id="completedCount">0</strong></article>
+      <article class="stat-card"><span>Due today</span><strong id="todayCount">0</strong></article>
+    </section>
+
+    <section class="content-panel">
+      <div class="toolbar">
+        <div><h2>Your tasks</h2><p class="muted">Review and manage your activities.</p></div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search tasks..." aria-label="Search tasks">
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="All">All tasks</option><option value="Pending">Pending</option><option value="Completed">Completed</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Task</th><th>Due date</th><th>Priority</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="taskTableBody"></tbody>
+        </table>
+      </div>
+      <div id="emptyState" class="empty-state"><div class="empty-icon">✓</div><h3>No tasks found</h3><p>Add a task to start organizing your work.</p><button class="primary-btn" id="emptyAddBtn">Add your first task</button></div>
+    </section>
+    <footer>Student Task & Reminder Manager <span>Section A2 · Local JSON storage</span></footer>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>
